@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Joel Garibay ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 
-<!--
-**joelgaribaygz/joelgaribaygz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Automation Specialist & Digital Ecosystem Builder**
 
-Here are some ideas to get you started:
+Specialized in bridging technical infrastructure with business operations, marketing automation, and analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌍  I'm based in Mexico City, Mexico
+
+### 🛠 Tech & Tools
+* **Automation & Integration:** n8n | Make | Zapier | REST APIs | Webhooks | WhatsApp API
+* **Development & Web:**
+[![My Skills](https://skillicons.dev/icons?i=js,php,html,css,mysql,postgres,react,nextjs,cloudflare,firebase,github,obsidian,wordpress,postman,supabase,vercel,threejs)](https://skillicons.dev)
+* **CRMs & Platforms:** HubSpot | Salesforce | Kommo CRM | Shopify | WordPress
+* **Analytics & AI:** GA4 | GTM | Looker Studio | SQL | Anthropic API | OpenAI API
+
+---
+📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/joelgaribay) | jgaribaygz@gmail.com
+
+
+Thanks for stopping by! Let's connect and explore the fascinating world of technology together.
